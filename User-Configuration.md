@@ -15,6 +15,7 @@ OptionalModpacks:
   Userdata: true # UserData
 PromptToContinue: true
 ```
+
 `GamePath` is where your game is located (where `HoneySelect2.exe` or `AI-Shoujo.exe` is). Do not use the mods folder here.
 
 `OptionalModpacks` is where you pick which optional packs you want. Setting any of these to `false` will not delete existing files.
