@@ -14,7 +14,6 @@ OptionalModpacks:
   BleedingEdge: false # Sideloader Modpack - Bleeding Edge
   Userdata: true # UserData
 PromptToContinue: true
-
 ```
 `GamePath` is where your game is located (where `HoneySelect2.exe` or `AI-Shoujo.exe` is). Do not use the mods folder here.
 
