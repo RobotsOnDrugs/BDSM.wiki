@@ -8,7 +8,7 @@ OptionalModpacks:
   MEShaders: true # Sideloader Modpack - MaterialEditor Shaders
   UncensorSelector: true # Sideloader Modpack - Uncensor Selector
   Exclusive: true # Sideloader Modpack - Exclusive HS2 or Sideloader Modpack - Exclusive AIS
-  Maps: false # Sideloader Modpack - Maps
+  StudioMaps: false # Sideloader Modpack - Maps
   HS2Maps: true # Sideloader Modpack - Maps (HS2 Game)
   Studio: false # Sideloader Modpack - Studio
   BleedingEdge: false # Sideloader Modpack - Bleeding Edge
